@@ -14,11 +14,12 @@ An Android companion dashboard for Meta Quest. This repository includes the side
 
 This version saves preferences only. It does not apply refresh rate or reboot Horizon OS. The world-scale value is a preference; each game needs its own support to apply it. The classic-menu toggle currently saves your choice but does not restore the system menu. The Ocular Migraine app is separate and is not integrated as a settings backend.
 
-## Downloads
+## Browse or download the source
 
-- [Mighty_MZD_Meta_hub-v0.2.apk](Mighty_MZD_Meta_hub-v0.2.apk) — debug-signed sideload APK.
-- [Mighty_MZD_Meta_hub-source-v0.2.zip](Mighty_MZD_Meta_hub-source-v0.2.zip) — complete Gradle project archive.
+- Browse the [Android Studio project files](android-project/).
+- Download the [clean project source archive](Mighty_MZD_Meta_hub-source-v0.2.1.zip).
+- Download the [v0.2 APK](Mighty_MZD_Meta_hub-v0.2.apk).
 
-To build from source, unzip the source archive and run `gradlew assembleDebug` on Windows or open the project in Android Studio.
+Open the android-project folder in Android Studio or run gradlew assembleDebug on Windows.
 
 Ocular Migraine project: https://github.com/petermg/TheOcularMigraineMCP
