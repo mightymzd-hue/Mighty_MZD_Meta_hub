@@ -1,23 +1,24 @@
 # Mighty_MZD Meta hub
 
-A clean two-tab Android companion hub for Meta Quest. This repository includes the sideloadable APK and a full Gradle project archive.
+An Android companion dashboard for Meta Quest. This repository includes the sideloadable APK and Android Studio project source.
 
 ## Current features
 
-- Gameplay tab with a model-limited refresh-rate slider and a world-scale preference slider.
-- Save profile settings locally on the headset.
-- Customisation tab with a saved preference for restoring the classic Quest menu.
-- Open The Ocular Migraine if installed, or visit its project page.
+- First launch asks you to select Quest 2, Quest 3S, or Quest 3. Change the headset later using **Change headset** in the Gameplay tab.
+- The refresh-rate slider is limited to the model's supported standard choices, up to 120 Hz.
+- Headset selection, refresh-rate preference, and world-scale preference save locally as you change them. The **Save gameplay profile** button also saves the profile.
+- The Customisation tab saves your classic-menu preference.
+- Open The Ocular Migraine if it is installed, or visit its project page.
 
 ## Current limits
 
-This first build saves the profile and customisation preferences locally. It does not itself apply headset refresh rate, reboot Horizon OS, change world scale in games, or restore the classic system menu. The Ocular Migraine button opens that app to apply settings through its own authorized debugging setup. A world-scale value only affects a game if that game supports applying it.
+This version saves preferences only. It does not apply refresh rate or reboot Horizon OS. The world-scale value is a preference; each game needs its own support to apply it. The classic-menu toggle currently saves your choice but does not restore the system menu. The Ocular Migraine app is separate and is not integrated as a settings backend.
 
-## Files
+## Downloads
 
-- Mighty_MZD_Meta_hub.apk — debug-signed sideload APK.
-- Mighty_MZD_Meta_hub-source.zip — Android Studio project, Java source, manifest, and Gradle Wrapper.
+- [Mighty_MZD_Meta_hub-v0.2.apk](Mighty_MZD_Meta_hub-v0.2.apk) — debug-signed sideload APK.
+- [Mighty_MZD_Meta_hub-source-v0.2.zip](Mighty_MZD_Meta_hub-source-v0.2.zip) — complete Gradle project archive.
 
-To build from source, unzip the source archive and run gradlew assembleDebug on Windows or open the project in Android Studio.
+To build from source, unzip the source archive and run `gradlew assembleDebug` on Windows or open the project in Android Studio.
 
 Ocular Migraine project: https://github.com/petermg/TheOcularMigraineMCP
